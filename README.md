@@ -12,8 +12,7 @@ The dashboard visualizes sales data segmented by product sub-categories, custome
 
 ## Dashboard Link
 
-[TheDashboard](#)  <!-- حطي هنا رابط الداشبورد الفعلي -->
-
+https://public.tableau.com/views/Book1_17268658298250/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 ---
 
 ## Questions and Answers
